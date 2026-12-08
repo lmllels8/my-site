@@ -1,0 +1,116 @@
+body {
+    background-color: #f5e7d3;
+    font-family: 'Times New Roman';
+}
+
+header {
+background-color: #e63900;
+    color: #000;
+    text-align: center;
+    padding: 5px 0;
+    font-size: 25px;
+    font-weight: bold;
+    border: 7px solid #000;
+}
+.container {
+    max-width: 95%;
+    margin: 0 auto;
+    padding: 0 20px 60px 20px;
+    margin-top: 40px;
+}
+.grid3 {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 30px;
+}
+.grid3 .card {
+    height: auto;
+    min-height: 400px;
+}
+.grid3 .card img{
+    object-fit: contain;
+    min-height: 300px;
+}
+.grid3 .card video{
+    object-fit: contain;
+    width: 100%;
+    min-height: 300px;
+}
+.grid1 {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.grid2 {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 30px;
+    max-width: 100%;
+    margin-top: 50px;
+}
+
+.card {
+    border: 5px solid #000000;
+    padding: 10px;
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+}
+.card img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.card p {
+    font-size: 20px;
+    color: #000000;
+    line-height: 1.3;
+    margin-top: 0;
+    margin-bottom: 10px;
+    text-align: center;
+}
+@media screen and (max-width: 992px) {
+    .grid1 {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+}
+@media screen and (max-width: 768px) {
+    header {
+        padding: 15px 10px;
+        border-width: 4px;
+    }
+    header h1 {
+        font-size: 22px;
+    }
+    .container {
+        padding: 0 15px;
+        margin-top: 20px;
+    }
+
+    .grid1, .grid2, .grid3 {
+        grid-template-columns: 1fr !important;
+        gap: 20px;
+        margin-top: 20px;
+    }
+    .card {
+        min-height: auto !important;
+        padding: 15px !important;
+    }
+    .card img, .grid3 .card img {
+        height: auto !important; 
+        min-height: auto !important;
+        max-height: 300px;
+        object-fit: contain !important;
+    }
+    .card video, .grid3 .card video {
+        min-height: auto !important;
+        height: auto !important;
+    }
+    .card p {
+        font-size: 16px !important;
+        line-height: 1.4 !important;
+    }
+}

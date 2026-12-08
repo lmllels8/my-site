@@ -1,0 +1,141 @@
+
+body {
+    background-color: #f5e7d3;
+    color: #333;
+    font-family: 'Times New Roman';
+}
+.media-controls {
+    margin: 10px 0;
+}
+
+.media-controls button {
+    padding: 6px 12px;
+    margin-right: 6px;
+
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.header {
+    background-color: #e63900;
+    color: #000;
+    text-align: center;
+    padding: 5px 0;
+    font-size: 35px;
+    font-weight: bold;
+    border: 7px solid #000;
+}
+.container {
+    max-width: 90%;
+    margin: 0 auto;
+    padding: 0 20px 50px 20px;
+}
+.category {
+    margin-bottom: 30px;
+    text-align: center;
+}
+.category .card img{
+    width: 100%;
+    height: 250px;
+    margin-bottom: 15px;
+    object-fit: cover;
+}
+.category h2 {
+    color: #000000;
+    font-weight: normal;
+    font-size: 55px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+.grid-layout {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    align-items: stretch;
+} 
+.card {
+    border: 5px solid #d94b3c;
+    padding: 15px;
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    min-height: 150px;
+}
+.nazv{
+    text-align: center;
+    font-size: 30px;
+    color: #333;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+.media {
+    width: 100%;
+    margin-bottom: 15px;
+    border-radius: 4px;
+}
+video.media{    
+    height: 400px;
+    object-fit: cover;
+}
+.card p {
+    color: #000000;
+    font-size: 20px;
+    text-align: left;
+    margin-bottom: 1px;
+    text-indent: 25px;
+}
+.track-card {
+    border: none;
+    padding: 0;
+    min-height: auto;
+    position: relative;
+    padding-bottom: 40px;
+
+}
+@media screen and (max-width: 992px) {
+    .grid-layout {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+}
+@media screen and (max-width: 768px) {
+    .header {
+        padding: 15px 10px;
+        border-width: 4px;
+    }
+    .header h1 {
+        font-size: 26px;
+    }
+    .container {
+        padding: 0 15px 30px 15px;
+    }
+    .grid-layout {
+        grid-template-columns: 1fr !important;
+        gap: 20px;
+    }
+    .category h2 {
+        font-size: 32px;
+        margin-bottom: 10px;
+    }
+    .card {
+        min-height: auto !important;
+    }
+    .nazv {
+        font-size: 22px; 
+    }
+    video.media {
+        height: auto !important; 
+        max-height: 250px; 
+        object-fit: contain !important;
+    }
+    .card p {
+        font-size: 16px;
+        text-indent: 15px;
+        line-height: 1.4;
+    }
+    .media-controls button {
+        padding: 8px 15px;
+        font-size: 16px;
+        margin-bottom: 10px;
+    }
+}
